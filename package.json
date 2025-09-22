@@ -1,0 +1,19 @@
+{
+  "name": "pemrograman-berbasis-platform",
+  "version": "1.0.0",
+  "description": "Basic of Javascript - sesi 2",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mendoanoppah/Javascript-Sesi-2.git"
+  },
+  "author": "ioo",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/mendoanoppah/Javascript-Sesi-2/issues"
+  },
+  "homepage": "https://github.com/mendoanoppah/Javascript-Sesi-2#readme"
+}
